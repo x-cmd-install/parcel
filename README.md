@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 44,030 · **Forks**: 2,337 · **Open issues**: 5,548 · **Contributors**: 411
+- **Stars**: 44,032 · **Forks**: 2,337 · **Open issues**: 5,548 · **Contributors**: 411
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 169 · **Closed issues**: 5125 · **Open issues**: 423 · **Commits**: 4196
+- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 169 · **Closed issues**: 5125 · **Open issues**: 423 · **Commits**: 4197
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 5 | 16 | 2 | 5 | 31 |
-| last60d | 2026-09-30 | 0 | 5 | 18 | 2 | 7 | 253 |
-| 90d | 2026-08-31 | 0 | 5 | 27 | 3 | 8 | 327 |
-| last180d | 2026-06-02 | 0 | 5 | 42 | 4 | 15 | 537 |
-| 360d | 2025-12-04 | 2 | 7 | 66 | 21 | 22 | 662 |
-| last720d | 2024-12-09 | 14 | 42 | 77 | 119 | 36 | 813 |
+| 30d | 2026-10-31 | 0 | 5 | 15 | 2 | 5 | 32 |
+| last60d | 2026-10-01 | 0 | 5 | 18 | 2 | 7 | 254 |
+| 90d | 2026-09-01 | 0 | 5 | 23 | 3 | 8 | 328 |
+| last180d | 2026-06-03 | 0 | 5 | 42 | 4 | 15 | 538 |
+| 360d | 2025-12-05 | 2 | 7 | 66 | 21 | 22 | 663 |
+| last720d | 2024-12-10 | 14 | 42 | 77 | 119 | 36 | 814 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for parcel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:04:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:08:38Z._
