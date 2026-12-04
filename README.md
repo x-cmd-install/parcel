@@ -37,22 +37,22 @@ Total: **145,176** lines of code across **3190** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,039 · **Forks**: 2,337 · **Open issues**: 5,549 · **Contributors**: 411
+- **Stars**: 44,039 · **Forks**: 2,336 · **Open issues**: 5,547 · **Contributors**: 411
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 170 · **Closed issues**: 5125 · **Open issues**: 424 · **Commits**: 4198
+- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 170 · **Closed issues**: 5123 · **Open issues**: 424 · **Commits**: 4198
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 5 | 16 | 2 | 6 | 33 |
-| last60d | 2026-10-03 | 0 | 5 | 19 | 2 | 8 | 255 |
-| 90d | 2026-09-03 | 0 | 5 | 24 | 3 | 9 | 329 |
-| last180d | 2026-06-05 | 0 | 5 | 42 | 4 | 16 | 539 |
-| 360d | 2025-12-07 | 1 | 6 | 67 | 21 | 23 | 664 |
-| last720d | 2024-12-12 | 14 | 42 | 78 | 117 | 37 | 815 |
+| 30d | 2026-11-04 | 0 | 5 | 12 | 2 | 6 | 33 |
+| last60d | 2026-10-05 | 0 | 5 | 19 | 2 | 8 | 255 |
+| 90d | 2026-09-05 | 0 | 5 | 24 | 3 | 9 | 329 |
+| last180d | 2026-06-07 | 0 | 5 | 42 | 4 | 16 | 539 |
+| 360d | 2025-12-09 | 1 | 6 | 67 | 18 | 23 | 664 |
+| last720d | 2024-12-14 | 14 | 42 | 78 | 113 | 36 | 815 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for parcel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:19:24Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:54:53Z._
