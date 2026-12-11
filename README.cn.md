@@ -24,6 +24,16 @@ x install parcel
 | Swift | 3,288 | 771 | 513 | 31 |
 | CHeader | 3,195 | 2,019 | 540 | 5 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.6 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/parcel-bundler/parcel>
@@ -37,22 +47,22 @@ x install parcel
 
 ## 流行度
 
-- **Star**: 44,033 · **Fork**: 2,338 · **开放 issue**: 5,547 · **贡献者**: 411
+- **Star**: 44,034 · **Fork**: 2,340 · **开放 issue**: 5,547 · **贡献者**: 411
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 2605 · **开放 PR**: 170 · **已关闭 issue**: 5123 · **开放 issue**: 424 · **提交数**: 4198
+- **发布数**: 52 · **已合并 PR**: 2605 · **开放 PR**: 172 · **已关闭 issue**: 5123 · **开放 issue**: 424 · **提交数**: 4198
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 4 | 8 | 0 | 3 | 14 |
-| last60d | 2026-10-11 | 0 | 5 | 22 | 2 | 8 | 224 |
-| 90d | 2026-09-11 | 0 | 5 | 25 | 3 | 9 | 308 |
-| last180d | 2026-06-13 | 0 | 5 | 42 | 4 | 15 | 534 |
-| 360d | 2025-12-15 | 1 | 6 | 68 | 18 | 23 | 664 |
-| last720d | 2024-12-20 | 13 | 41 | 79 | 112 | 36 | 813 |
+| 30d | 2026-11-11 | 0 | 4 | 9 | 0 | 3 | 14 |
+| last60d | 2026-10-12 | 0 | 5 | 24 | 2 | 8 | 224 |
+| 90d | 2026-09-12 | 0 | 5 | 27 | 3 | 9 | 308 |
+| last180d | 2026-06-14 | 0 | 5 | 44 | 4 | 15 | 534 |
+| 360d | 2025-12-16 | 1 | 6 | 70 | 18 | 23 | 664 |
+| last720d | 2024-12-21 | 13 | 41 | 81 | 112 | 36 | 813 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ parcel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:51:11Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:19:50Z._
