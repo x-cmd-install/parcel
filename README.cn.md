@@ -24,16 +24,6 @@ x install parcel
 | Swift | 3,288 | 771 | 513 | 31 |
 | CHeader | 3,195 | 2,019 | 540 | 5 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.6 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/parcel-bundler/parcel>
@@ -47,22 +37,22 @@ x install parcel
 
 ## 流行度
 
-- **Star**: 44,037 · **Fork**: 2,343 · **开放 issue**: 5,551 · **贡献者**: 411
+- **Star**: 44,039 · **Fork**: 2,345 · **开放 issue**: 5,551 · **贡献者**: 411
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 2605 · **开放 PR**: 179 · **已关闭 issue**: 5123 · **开放 issue**: 428 · **提交数**: 4198
+- **发布数**: 52 · **已合并 PR**: 2605 · **开放 PR**: 181 · **已关闭 issue**: 5123 · **开放 issue**: 428 · **提交数**: 4198
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 4 | 13 | 0 | 6 | 9 |
-| last60d | 2026-10-16 | 0 | 5 | 27 | 2 | 10 | 191 |
-| 90d | 2026-09-16 | 0 | 5 | 32 | 3 | 13 | 298 |
-| last180d | 2026-06-18 | 0 | 5 | 48 | 4 | 19 | 522 |
-| 360d | 2025-12-20 | 1 | 6 | 75 | 18 | 25 | 664 |
-| last720d | 2024-12-25 | 13 | 38 | 85 | 112 | 40 | 809 |
+| 30d | 2026-11-16 | 0 | 4 | 14 | 0 | 6 | 9 |
+| last60d | 2026-10-17 | 0 | 5 | 29 | 2 | 10 | 191 |
+| 90d | 2026-09-17 | 0 | 5 | 34 | 3 | 12 | 298 |
+| last180d | 2026-06-19 | 0 | 5 | 52 | 4 | 19 | 522 |
+| 360d | 2025-12-21 | 1 | 6 | 79 | 18 | 25 | 664 |
+| last720d | 2024-12-26 | 13 | 38 | 89 | 111 | 40 | 809 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ parcel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T20:02:07Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:49:04Z._

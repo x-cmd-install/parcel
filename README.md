@@ -24,16 +24,6 @@ Total: **145,176** lines of code across **3190** files in the top 5 languages.
 | Swift | 3,288 | 771 | 513 | 31 |
 | CHeader | 3,195 | 2,019 | 540 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.6 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/parcel-bundler/parcel>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 44,037 · **Forks**: 2,343 · **Open issues**: 5,551 · **Contributors**: 411
+- **Stars**: 44,039 · **Forks**: 2,345 · **Open issues**: 5,551 · **Contributors**: 411
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 179 · **Closed issues**: 5123 · **Open issues**: 428 · **Commits**: 4198
+- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 181 · **Closed issues**: 5123 · **Open issues**: 428 · **Commits**: 4198
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 4 | 13 | 0 | 6 | 9 |
-| last60d | 2026-10-16 | 0 | 5 | 27 | 2 | 10 | 191 |
-| 90d | 2026-09-16 | 0 | 5 | 32 | 3 | 13 | 298 |
-| last180d | 2026-06-18 | 0 | 5 | 48 | 4 | 19 | 522 |
-| 360d | 2025-12-20 | 1 | 6 | 75 | 18 | 25 | 664 |
-| last720d | 2024-12-25 | 13 | 38 | 85 | 112 | 40 | 809 |
+| 30d | 2026-11-16 | 0 | 4 | 14 | 0 | 6 | 9 |
+| last60d | 2026-10-17 | 0 | 5 | 29 | 2 | 10 | 191 |
+| 90d | 2026-09-17 | 0 | 5 | 34 | 3 | 12 | 298 |
+| last180d | 2026-06-19 | 0 | 5 | 52 | 4 | 19 | 522 |
+| 360d | 2025-12-21 | 1 | 6 | 79 | 18 | 25 | 664 |
+| last720d | 2024-12-26 | 13 | 38 | 89 | 111 | 40 | 809 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for parcel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:02:04Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:49:03Z._
