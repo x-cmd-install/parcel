@@ -14,13 +14,13 @@ x install parcel
 
 ## Code insight
 
-Total: **145,176** lines of code across **3190** files in the top 5 languages.
+Total: **146,059** lines of code across **3200** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 100,823 | 3,561 | 9,076 | 244 |
-| Json | 16,660 | 0 | 12 | 1392 |
-| JavaScript | 10,990 | 792 | 1,079 | 1518 |
+| Rust | 101,589 | 3,590 | 9,130 | 245 |
+| Json | 16,705 | 0 | 12 | 1396 |
+| JavaScript | 11,037 | 797 | 1,086 | 1523 |
 | Swift | 3,288 | 771 | 513 | 31 |
 | CHeader | 3,195 | 2,019 | 540 | 5 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.4` (2026-02-02)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 44,034 · **Forks**: 2,335 · **Open issues**: 5,555 · **Contributors**: 410
+- **Stars**: 44,035 · **Forks**: 2,335 · **Open issues**: 5,555 · **Contributors**: 410
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2605 · **Open PRs**: 197 · **Closed issues**: 5124 · **Open issues**: 431 · **Commits**: 4198
+- **Releases**: 52 · **Merged PRs**: 2607 · **Open PRs**: 198 · **Closed issues**: 5125 · **Open issues**: 430 · **Commits**: 4200
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 31 | 0 | 9 | 4 |
-| last60d | 2026-10-25 | 0 | 5 | 46 | 2 | 14 | 98 |
-| 90d | 2026-09-25 | 0 | 5 | 49 | 2 | 16 | 277 |
-| last180d | 2026-06-27 | 0 | 5 | 69 | 4 | 21 | 506 |
-| 360d | 2025-12-29 | 1 | 6 | 96 | 19 | 28 | 661 |
-| last720d | 2025-01-03 | 13 | 35 | 105 | 111 | 43 | 806 |
+| 30d | 2026-11-25 | 0 | 4 | 32 | 0 | 9 | 6 |
+| last60d | 2026-10-26 | 0 | 7 | 47 | 2 | 14 | 100 |
+| 90d | 2026-09-26 | 0 | 7 | 50 | 2 | 16 | 279 |
+| last180d | 2026-06-28 | 0 | 7 | 70 | 4 | 21 | 508 |
+| 360d | 2025-12-30 | 1 | 8 | 97 | 19 | 28 | 663 |
+| last720d | 2025-01-04 | 13 | 37 | 106 | 112 | 42 | 808 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for parcel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:35Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:22:44Z._
