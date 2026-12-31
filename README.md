@@ -14,13 +14,13 @@ x install parcel
 
 ## Code insight
 
-Total: **167,357** lines of code across **3662** files in the top 5 languages.
+Total: **167,803** lines of code across **3695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 114,451 | 3,938 | 9,955 | 263 |
-| Json | 18,553 | 0 | 12 | 1533 |
-| JavaScript | 12,362 | 865 | 1,185 | 1801 |
+| Rust | 114,636 | 3,969 | 9,964 | 263 |
+| Json | 18,751 | 0 | 12 | 1541 |
+| JavaScript | 12,425 | 871 | 1,196 | 1826 |
 | Swift | 5,313 | 1,192 | 747 | 36 |
 | Go | 4,718 | 1,752 | 676 | 29 |
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 44,037 · **Forks**: 2,335 · **Open issues**: 5,556 · **Contributors**: 410
+- **Stars**: 44,036 · **Forks**: 2,336 · **Open issues**: 5,557 · **Contributors**: 410
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2618 · **Open PRs**: 187 · **Closed issues**: 5127 · **Open issues**: 429 · **Commits**: 4211
+- **Releases**: 52 · **Merged PRs**: 2620 · **Open PRs**: 187 · **Closed issues**: 5127 · **Open issues**: 430 · **Commits**: 4213
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 13 | 23 | 0 | 9 | 13 |
-| last60d | 2026-10-31 | 0 | 18 | 38 | 2 | 15 | 49 |
-| 90d | 2026-10-01 | 0 | 18 | 41 | 2 | 17 | 268 |
-| last180d | 2026-07-03 | 0 | 18 | 62 | 3 | 21 | 496 |
-| 360d | 2026-01-04 | 1 | 19 | 89 | 18 | 29 | 671 |
-| last720d | 2025-01-09 | 13 | 46 | 97 | 112 | 43 | 817 |
+| 30d | 2026-12-01 | 0 | 14 | 23 | 0 | 10 | 15 |
+| last60d | 2026-11-01 | 0 | 20 | 38 | 2 | 16 | 51 |
+| 90d | 2026-10-02 | 0 | 20 | 41 | 2 | 18 | 270 |
+| last180d | 2026-07-04 | 0 | 20 | 62 | 3 | 22 | 498 |
+| 360d | 2026-01-05 | 1 | 21 | 89 | 18 | 30 | 673 |
+| last720d | 2025-01-10 | 13 | 48 | 97 | 112 | 44 | 819 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for parcel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:30:58Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:50Z._
